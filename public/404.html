@@ -1,0 +1,63 @@
+<!--
+  "Page not found" page, served by GitHub Pages and Cloudflare Pages with a real 404 status.
+  Static on purpose: no Vue, no JavaScript, no external files (the site's Content Security
+  Policy only allows scripts from the site itself). Because it can't read src/config/business.js,
+  the phone number below is a copy: keep it in sync with that file.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#29234F">
+  <title>Page not found | Southern and Sons</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: #FAF9F7;
+      color: #29234F;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 20px;
+      line-height: 1.6;
+    }
+    header { background: #29234F; color: #FFF4E8; padding: 20px 24px; }
+    header a { color: #FFF4E8; font-size: 22px; font-weight: 700; text-decoration: none; }
+    main { flex: 1; width: 100%; max-width: 640px; margin: 0 auto; padding: 48px 24px; text-align: center; }
+    h1 { font-size: 32px; line-height: 1.25; margin: 0 0 16px; }
+    p { margin: 0 0 32px; }
+    .button {
+      display: block;
+      width: 100%;
+      max-width: 400px;
+      margin: 0 auto 32px;
+      padding: 18px 24px;
+      background: #C8323A;
+      color: #FFFFFF;
+      font-size: 22px;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+    .button:hover { background: #A82830; }
+    .button:focus-visible, .call:focus-visible, header a:focus-visible { outline: 3px solid #29234F; outline-offset: 3px; }
+    header a:focus-visible { outline-color: #FFF4E8; }
+    .call { margin: 0; }
+    .call a { color: #29234F; font-weight: 700; text-decoration: underline; white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <header><a href="/">Southern and Sons Small Engine Repair</a></header>
+  <main>
+    <h1>Sorry, we couldn't find that page</h1>
+    <p>The page may have moved. Let's get you back on track.</p>
+    <a class="button" href="/">Go to the home page</a>
+    <p class="call">Or call us: <a href="tel:+13213391790">(321) 339-1790</a></p>
+  </main>
+</body>
+</html>
